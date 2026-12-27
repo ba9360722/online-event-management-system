@@ -1,0 +1,6 @@
+event_db.sql
+check_setup.php
+csrf_test.html
+.vscode/
+uploads/*
+!uploads/.gitkeep

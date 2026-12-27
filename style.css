@@ -1,0 +1,562 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #4a3aff;
+    border-bottom: 3px solid #4a3aff;
+    padding-bottom: 8px;
+}
+
+a {
+    color: #4a3aff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Forms */
+form br {
+    display: none;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+}
+
+button {
+    background: #4a3aff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3326cc;
+}
+
+/* Delete button red */
+form[action="delete_event.php"] {
+    display: inline;
+}
+
+form[action="delete_event.php"] button {
+    background: #dc3545;
+    padding: 6px 14px;
+}
+
+/* Event cards */
+body > div {
+    background: white;
+    border: none !important;
+    border-radius: 10px;
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+body > div h3 {
+    margin-top: 0;
+    color: #222;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background: #4a3aff;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover td {
+    background: #f0f0ff;
+}/* ===== Home page ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4a3aff;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 18px;
+    font-weight: normal;
+}
+
+.hero {
+    background: linear-gradient(135deg, #4a3aff, #7b6cff);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    margin: 0 0 8px 0;
+}
+
+.hero p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card .num {
+    font-size: 28px;
+    font-weight: bold;
+    color: #4a3aff;
+}
+
+.stat-card .label {
+    color: #777;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    background: #4a3aff;
+    color: white !important;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #3326cc;
+    text-decoration: none;
+}
+
+.btn-outline {
+    background: white;
+    color: #4a3aff !important;
+    border: 2px solid #4a3aff;
+}
+
+.btn-outline:hover {
+    background: #f0f0ff;
+}
+
+.btn-success {
+    background: #28a745;
+}
+
+.btn-success:hover {
+    background: #1e8a38;
+}
+
+.btn-danger {
+    background: #dc3545;
+}
+
+.btn-danger:hover {
+    background: #b52a37;
+}
+
+select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.filter-row input,
+.filter-row select {
+    margin-bottom: 0;
+    max-width: 220px;
+}
+
+/* ===== Dashboard chart ===== */
+.chart-box {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-box h3 {
+    margin-top: 0;
+    color: #222;
+}
+
+.bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.bar-label {
+    width: 170px;
+    font-size: 14px;
+    padding-right: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.bar-track {
+    flex: 1;
+    background: #eceefb;
+    border-radius: 6px;
+    height: 22px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    background: #4a3aff;
+    height: 100%;
+    border-radius: 6px;
+}
+
+.bar-value {
+    width: 50px;
+    text-align: right;
+    font-weight: bold;
+    color: #4a3aff;
+}
+
+/* ===== Wishlist heart ===== */
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heart-form {
+    display: inline;
+}
+
+.heart-btn {
+    background: none;
+    border: none;
+    color: #e63946;
+    font-size: 24px;
+    padding: 0 6px;
+    cursor: pointer;
+}
+
+.heart-btn:hover {
+    background: none;
+    transform: scale(1.15);
+}
+
+.heart-btn.off {
+    color: #999;
+}
+
+.heart-btn.off:hover {
+    color: #e63946;
+}
+
+/* ===== Pagination ===== */
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.pagination a,
+.pagination span {
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: white;
+    border: 1px solid #ccc;
+    font-weight: bold;
+}
+
+.pagination a:hover {
+    background: #f0f0ff;
+    text-decoration: none;
+}
+
+.pagination .current {
+    background: #4a3aff;
+    color: white;
+    border-color: #4a3aff;
+}
+
+.pagination .disabled {
+    color: #aaa;
+}
+/* ===== Status badges ===== */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.badge-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.reason-box {
+    background: #fff5f5;
+    border-left: 4px solid #dc3545;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.review-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.review-actions input {
+    margin-bottom: 0;
+}
+/* ===== Notifications ===== */
+.notif {
+    background: white;
+    border-left: 4px solid #ccc;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.notif.unread {
+    border-left-color: #4a3aff;
+    background: #f0f0ff;
+}
+
+.notif small {
+    color: #777;
+}
+
+.count-badge {
+    display: inline-block;
+    background: #dc3545;
+    color: white;
+    border-radius: 12px;
+    padding: 1px 8px;
+    font-size: 12px;
+    margin-left: 6px;
+}
+/* ===== Dark mode ===== */
+#theme-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 22px;
+    background: #4a3aff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+html.dark body {
+    background: #14151f;
+    color: #e6e6f0;
+}
+
+html.dark h2 {
+    color: #9b90ff;
+    border-bottom-color: #9b90ff;
+}
+
+html.dark .chart-box h3,
+html.dark body > div h3 {
+    color: #e6e6f0;
+}
+
+html.dark a {
+    color: #9b90ff;
+}
+
+html.dark .nav-links a {
+    color: white;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+    background: #1f2133;
+    color: #e6e6f0;
+    border-color: #3a3d5c;
+}
+
+html.dark body > div,
+html.dark .stat-card,
+html.dark .chart-box,
+html.dark table,
+html.dark .notif,
+html.dark .ticket,
+html.dark .pagination a,
+html.dark .pagination span {
+    background: #1f2133;
+    color: #e6e6f0;
+}
+
+html.dark .pagination .current {
+    background: #4a3aff;
+    color: white;
+}
+
+html.dark .notif.unread {
+    background: #252850;
+}
+
+html.dark [style*="background:white"] {
+    background: #1f2133 !important;
+    color: #e6e6f0 !important;
+}
+
+html.dark .btn-outline {
+    background: #1f2133;
+    color: #9b90ff !important;
+    border-color: #9b90ff;
+}
+
+html.dark td {
+    border-bottom-color: #2f3250;
+}
+
+html.dark tr:hover td {
+    background: #272a4a;
+}
+
+html.dark .bar-track,
+html.dark .seat-bar {
+    background: #2a2d4a;
+}
+
+html.dark .stat-card .label {
+    color: #a0a3c0;
+}
+
+html.dark .reason-box {
+    background: #3a1f24;
+    color: #f1c0c5;
+}
+
+html.dark .ticket-head h2 {
+    color: white;
+}
+
+@media print {
+    #theme-toggle {
+        display: none;
+    }
+
+    html.dark body,
+    html.dark .ticket,
+    html.dark .ticket td {
+        background: white !important;
+        color: black !important;
+    }
+}
+/* ===== Featured events ===== */
+.badge-featured {
+    background: #fff3cd;
+    color: #8a5a00;
+    margin-bottom: 8px;
+}
+
+.featured-card {
+    box-shadow: 0 0 0 2px #f5a623, 0 2px 8px rgba(0, 0, 0, 0.1);
+}
